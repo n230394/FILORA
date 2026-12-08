@@ -1,0 +1,14 @@
+nav {
+  background: rgba(180, 247, 188, 0.847);
+  height: 70px;
+  width: 100%;
+  position: relative;
+}
+
+nav .logo img {
+  height: 50px;
+  width: 50PX;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
